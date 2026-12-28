@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /api/
+
+Sitemap: https://magomedov29.github.io/btuning/sitemap.xml
