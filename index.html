@@ -14,9 +14,9 @@
 <link rel="preload" href="./assets/flex-cyrillic-dUEu_bum.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="./assets/shout-cyrillic-CrA_i7p8.woff2" as="font" type="font/woff2" crossorigin>
 <noscript><style>.loader,.pick2,.levels,.form{display:none!important}.cover .low{opacity:1!important;visibility:visible!important}</style></noscript>
-  <script type="module" crossorigin src="./assets/index-COdPwnpJ.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/api-9I65aOem.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-CgYHMy9J.css">
+  <script type="module" crossorigin src="./assets/index-BXZlpoyx.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/api-BGDvf0H-.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-O54kTS3U.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -71,7 +71,7 @@
     <svg class="tick" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle cx="32" cy="32" r="30" pathLength="1"/><path d="m20 33 8.500 8.500L45 24" pathLength="1"/></svg>
     <h3 id="ready-h" tabindex="-1"></h3>
     <p id="ready-p"></p>
-    <p class="acts"><a class="btn" id="send" target="_blank" rel="noopener noreferrer" href="#contacts" hidden>Отправить в WhatsApp <svg width="16" height="16" aria-hidden="true"><use href="#arrow"/></svg></a><button class="link" type="button" id="again">Новая запись</button></p>
+    <p class="acts"><a class="btn" id="send" target="_blank" rel="noopener noreferrer" href="#contacts" hidden>Отправить в WhatsApp <svg width="16" height="16" aria-hidden="true"><use href="#arrow"/></svg></a><button class="link" type="button" data-maps>Как добраться</button><button class="link" type="button" id="again">Новая запись</button></p>
   </div>
 </section>
 </main>
@@ -80,5 +80,13 @@
   <img src="./img/logo.webp" width="480" height="480" loading="lazy" alt="Круглый знак Black Tuning">
   <address id="contacts"></address>
 </footer>
+<dialog class="maps" id="maps" aria-labelledby="maps-h">
+  <div>
+    <h2 id="maps-h">Открыть в картах</h2>
+    <p id="maps-p"></p>
+    <ul id="maps-list"></ul>
+    <button class="btn ghost" type="button">Закрыть</button>
+  </div>
+</dialog>
 </body>
 </html>
