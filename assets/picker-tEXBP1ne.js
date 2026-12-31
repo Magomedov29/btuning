@@ -1,4 +1,4 @@
-import{r as e,t}from"./dom-CLRd8r4G.js";var n=e=>e.toLowerCase().replaceAll(`ё`,`е`).replace(/[^a-zа-я0-9]+/g,` `).trim(),r=e=>e.trim().split(`
+import{r as e,t}from"./dom-Dzb0kP3R.js";var n=e=>e.toLowerCase().replaceAll(`ё`,`е`).replace(/[^a-zа-я0-9]+/g,` `).trim(),r=e=>e.trim().split(`
 `).map(e=>{let[t,r,i]=e.split(`|`).map(e=>e.trim()),a={name:t,mark:(/[а-я]/i.test(t)?r:t).toLowerCase().replace(/[ &]+/g,`-`),words:n(`${t} ${r}`)};return a.cars=(i?i.split(`, `):[]).map(e=>{let[r,i=``]=e.split(`=`);return{brand:a,name:r,full:`${t} ${r}`,words:`${a.words} ${n(`${r} ${i}`)}`}}),a}),i=r(`
 Lada | лада ваз жигули | Granta=гранта, Kalina=калина, Largus=ларгус, Niva Legend=нива легенд, Niva Travel=нива тревел, Priora=приора, Vesta=веста, Iskra=искра, XRAY=иксрей
 Audi | ауди | A3=а3, A4=а4, A5=а5, A6=а6, A7=а7, A8=а8, Q3=ку3, Q5=ку5, Q7=ку7, Q8=ку8, e-tron=етрон
